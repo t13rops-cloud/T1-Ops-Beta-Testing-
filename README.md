@@ -1,20 +1,36 @@
 # T1 Operations Wear OS Beta
 
-U.S. Wear OS volunteers wanted for the T1 Operations Rugged and Blackout closed beta.
+We're recruiting volunteers with a **Wear OS 4+ watch and a U.S. Google Play account** to install, wear and give honest feedback on tactical Rugged and Blackout watch faces. All ten faces are in closed testing.
 
-1. Join the [WearOS App Testing Community](https://groups.google.com/g/wearos-app-testing-community) with the Google account you use on Google Play.
-2. Pick a face below and select **Become a tester**.
-3. [Email T1 Operations](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code) with the face name and your watch model for a free promo code before purchasing. Codes are available through December 29, subject to availability.
-4. Install the face, stay opted in for 14 consecutive days, and try it in daily use.
+[Full beta installation guide](https://t1ops.com/testers?utm_source=github_readme&utm_medium=community&utm_campaign=wearos_beta)
 
-**Rugged** · [01](https://play.google.com/apps/testing/com.t1ops.rugged01) · [02](https://play.google.com/apps/testing/com.t1ops.rugged02) · [03](https://play.google.com/apps/testing/com.t1ops.rugged03) · [04](https://play.google.com/apps/testing/com.t1ops.rugged04) · [05](https://play.google.com/apps/testing/com.t1ops.rugged05)
+## How to test
 
-**Blackout** · [01](https://play.google.com/apps/testing/com.t1ops.blackout01) · [02](https://play.google.com/apps/testing/com.t1ops.blackout02) · [03](https://play.google.com/apps/testing/com.t1ops.blackout03) · [05](https://play.google.com/apps/testing/com.t1ops.blackout05)
+1. Join the [official T1 Operations tester group](https://groups.google.com/g/t1ops-wear-os-testers) with the Google account used on your watch.
+2. Choose a face below and select **Become a tester**. One face is enough to help.
+3. If Google Play shows a price, [request a free promo code](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code) with the face name and watch model. Redeem it with the same account before paying. Availability is limited.
+4. Use the corresponding Install link, select your watch in Google Play, then apply the face in your watch's face picker. If the watch is missing from the picker, use the Play Store on the watch with the same account.
+5. Stay opted in for 14 consecutive days and use the face in daily life. Honest reports of problems are just as valuable as successes.
 
-Blackout 04 is pending Google Play review.
+## Choose a face
+
+Priority: **Rugged 02, Rugged 05, Blackout 02, Blackout 03 and Blackout 05.** Rugged 01 also needs testers.
+
+| Face | Join beta | Install on watch |
+|---|---|---|
+| Rugged 01 | [Join](https://t1ops.com/beta/rugged01/join) | [Install](https://t1ops.com/beta/rugged01/install) |
+| Rugged 02 | [Join](https://t1ops.com/beta/rugged02/join) | [Install](https://t1ops.com/beta/rugged02/install) |
+| Rugged 03 | [Join](https://t1ops.com/beta/rugged03/join) | [Install](https://t1ops.com/beta/rugged03/install) |
+| Rugged 04 | [Join](https://t1ops.com/beta/rugged04/join) | [Install](https://t1ops.com/beta/rugged04/install) |
+| Rugged 05 | [Join](https://t1ops.com/beta/rugged05/join) | [Install](https://t1ops.com/beta/rugged05/install) |
+| Blackout 01 | [Join](https://t1ops.com/beta/blackout01/join) | [Install](https://t1ops.com/beta/blackout01/install) |
+| Blackout 02 | [Join](https://t1ops.com/beta/blackout02/join) | [Install](https://t1ops.com/beta/blackout02/install) |
+| Blackout 03 | [Join](https://t1ops.com/beta/blackout03/join) | [Install](https://t1ops.com/beta/blackout03/install) |
+| Blackout 04 | [Join](https://t1ops.com/beta/blackout04/join) | [Install](https://t1ops.com/beta/blackout04/install) |
+| Blackout 05 | [Join](https://t1ops.com/beta/blackout05/join) | [Install](https://t1ops.com/beta/blackout05/install) |
 
 ## Feedback
 
-Share your watch model, Wear OS version, face name, and what happened when checking readability, customization, complications, or always-on display. Use [Issues](https://github.com/t13rops-cloud/T1-Ops-Beta-Testing-/issues) for reproducible bugs or email t13rops@gmail.com. Keep personal information out of public issues.
+Tell us the face name, watch model, Wear OS version, whether it installed and applied, and what you noticed about outdoor readability, customization, complications, or always-on display. If installation failed, tell us where and the exact Play Store message. Use [Issues](https://github.com/t13rops-cloud/T1-Ops-Beta-Testing-/issues) for reproducible bugs or [email beta feedback](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20feedback). Keep personal information out of public issues.
 
-We’re happy to test your Android or Wear OS app in return. Include your opt-in link when you reach out.
+Thanks for helping make T1 Operations better. No purchase, public rating or reciprocal testing obligation is required.
