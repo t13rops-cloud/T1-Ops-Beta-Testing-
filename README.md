@@ -14,7 +14,7 @@ We're recruiting volunteers with a **Wear OS 4+ watch and a Google Play account 
 
 ## Choose a face
 
-Priority: **Rugged 02, Rugged 05, Blackout 02, Blackout 03 and Blackout 05.** Rugged 01 was just one opt-in short at the latest check.
+Priority: **Rugged 02, Rugged 05 and Blackout 02.** Rugged 01, Rugged 03 and Blackout 04 have reached at least 12 opt-ins; please keep testing and stay opted in. Rugged 02, Rugged 05 and Blackout 02 are our highest priorities, each with 4 of 12 opted in at the latest check. Blackout 03 and Blackout 05 also need testers.
 
 | Face | Join beta | Install on watch |
 |---|---|---|
