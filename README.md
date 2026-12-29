@@ -29,6 +29,38 @@ Priority: **Rugged 02, Rugged 05, Blackout 02, Blackout 03 and Blackout 05.** Ru
 | Blackout 04 | [Join](https://t1ops.com/beta/blackout04/join) | [Install](https://t1ops.com/beta/blackout04/install) |
 | Blackout 05 | [Join](https://t1ops.com/beta/blackout05/join) | [Install](https://t1ops.com/beta/blackout05/install) |
 
+## Guides rapides / Kurzanleitungen / Guías rápidas
+
+### Français — France, Belgique, Luxembourg et autres pays de l'UE
+
+Vous avez une montre Wear OS 4 ou version ultérieure ? Aidez-nous à tester gratuitement les cadrans T1 Operations Rugged et Blackout (codes promotionnels selon disponibilité et éligibilité).
+
+1. Rejoignez le [groupe de test](https://groups.google.com/g/t1ops-wear-os-testers) avec le compte Google de votre montre.
+2. Dans le tableau ci-dessus, choisissez un cadran et cliquez sur **Join**, puis sur **Devenir testeur** dans Google Play.
+3. Une fois inscrit, si un prix s'affiche, [demandez un code promotionnel gratuit](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code) ; ne payez pas pour participer.
+4. Cliquez sur **Install**, installez le cadran sur votre montre et appliquez-le. Restez inscrit au test pendant 14 jours consécutifs.
+5. Envoyez-nous votre modèle de montre, votre pays Google Play et vos remarques sur l'installation et l'utilisation. Si la montre n'apparaît pas, actualisez le Play Store sur la montre ou videz son cache.
+
+### Deutsch — Deutschland, Österreich und andere EU-Länder
+
+Helfen Sie uns, die Rugged- und Blackout-Zifferblätter auf einer echten Wear OS 4+ Smartwatch zu testen.
+
+1. Treten Sie der [Testgruppe](https://groups.google.com/g/t1ops-wear-os-testers) mit dem Google-Konto Ihrer Uhr bei.
+2. Wählen Sie oben ein Zifferblatt aus, klicken Sie auf **Join** und melden Sie sich als Tester an.
+3. Falls ein Preis angezeigt wird, [fordern Sie nach der Anmeldung einen kostenlosen Aktionscode an](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code), sofern verfügbar. Bitte bezahlen Sie nicht für die Teilnahme.
+4. Wählen Sie **Install**, installieren und aktivieren Sie das Zifferblatt auf Ihrer Uhr. Bleiben Sie 14 Tage in Folge angemeldet.
+5. Senden Sie uns ehrliches Feedback mit Uhrenmodell und Google-Play-Land. Falls die Uhr fehlt, aktualisieren Sie den Play Store auf der Uhr oder leeren Sie dessen Cache.
+
+### Español — España y otros países de la UE
+
+Buscamos personas con un reloj Wear OS 4 o posterior que puedan instalar y probar nuestras esferas Rugged y Blackout.
+
+1. Únete al [grupo de pruebas](https://groups.google.com/g/t1ops-wear-os-testers) con la cuenta de Google de tu reloj.
+2. Elige una esfera en la tabla, pulsa **Join** y regístrate como participante de la prueba.
+3. Si aparece un precio tras registrarte, [solicita un código promocional gratuito](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code), sujeto a disponibilidad. No pagues para participar.
+4. Pulsa **Install**, instala y aplica la esfera en tu reloj. Permanece inscrito durante 14 días consecutivos.
+5. Envíanos tus comentarios, modelo de reloj y país de Google Play. Si no aparece tu reloj, actualiza Play Store en el reloj o borra su caché.
+
 ## Feedback
 
 Tell us the face name, watch model, Wear OS version, Google Play account country, whether it installed and applied, and what you noticed about outdoor readability, customization, complications, or always-on display. If installation failed, tell us where and the exact Play Store message. Use [Issues](https://github.com/t13rops-cloud/T1-Ops-Beta-Testing-/issues) for reproducible bugs or [email beta feedback](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20feedback). Keep personal information out of public issues.
