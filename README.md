@@ -29,7 +29,7 @@ Priority: **Rugged 02, Rugged 05, Blackout 02, Blackout 03 and Blackout 05.** Ru
 | Blackout 04 | [Join](https://t1ops.com/beta/blackout04/join) | [Install](https://t1ops.com/beta/blackout04/install) |
 | Blackout 05 | [Join](https://t1ops.com/beta/blackout05/join) | [Install](https://t1ops.com/beta/blackout05/install) |
 
-## Guides rapides / Kurzanleitungen / Guías rápidas
+## Guides rapides / Kurzanleitungen / Guías rápidas / Guias rápidos
 
 ### Français — France, Belgique, Luxembourg et autres pays de l'UE
 
@@ -60,6 +60,16 @@ Buscamos personas con un reloj Wear OS 4 o posterior que puedan instalar y proba
 3. Si aparece un precio tras registrarte, [solicita un código promocional gratuito](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code), sujeto a disponibilidad. No pagues para participar.
 4. Pulsa **Install**, instala y aplica la esfera en tu reloj. Permanece inscrito durante 14 días consecutivos.
 5. Envíanos tus comentarios, modelo de reloj y país de Google Play. Si no aparece tu reloj, actualiza Play Store en el reloj o borra su caché.
+
+### Português — Portugal
+
+Procuramos voluntários com um relógio Wear OS 4 ou posterior para instalar e testar os mostradores Rugged e Blackout da T1 Operations.
+
+1. Adira ao [grupo de testes](https://groups.google.com/g/t1ops-wear-os-testers) com a conta Google utilizada no seu relógio.
+2. Escolha um mostrador na tabela acima, clique em **Join** e aceite participar no teste do Google Play.
+3. Se aparecer um preço após a adesão, [peça um código promocional gratuito](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code), sujeito a disponibilidade e elegibilidade. Não pague para participar.
+4. Clique em **Install**, instale o mostrador no relógio e ative-o. Mantenha a inscrição no teste durante 14 dias consecutivos.
+5. Envie-nos o modelo do relógio, a versão do Wear OS, o país da conta Google Play e os seus comentários sobre a instalação e a utilização. Se o relógio não aparecer, atualize a Play Store no relógio ou limpe a cache.
 
 ## Feedback
 
