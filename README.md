@@ -4,6 +4,15 @@ We're recruiting volunteers with a **Wear OS 4+ watch and a Google Play account 
 
 [Full beta installation guide](https://t1ops.com/testers?utm_source=github_readme&utm_medium=community&utm_campaign=wearos_beta)
 
+## NEXTGEN — 48 upcoming watch faces (prelaunch)
+
+The T1 Operations NEXTGEN collection is in preparation for Google Play closed testing: 48 distinct Rugged, Tactical, Aviation, Black Ops, Blackout and Christian designs. All 48 passed the latest automated emulator dial check; physical-watch validation and Play release steps are still pending. **These 48 are not yet available for installation.**
+
+[Preview NEXTGEN designs](https://t1ops.com/nextgen) · [Join the official tester group](https://groups.google.com/g/t1ops-wear-os-testers)
+
+Interested in testing on a real Galaxy Watch, Pixel Watch or another compatible Wear OS 4+ watch? Join the group and tell us your watch model, Wear OS version, Play country and preferred design. We will announce opt-in and install links as each face becomes available. In the meantime, the 20 existing closed-beta faces below are available to eligible testers; please install, apply and use a face and share honest feedback. Please do not pay to participate; ask about available promotional codes.
+
+
 ## How to test
 
 1. Join the [official T1 Operations tester group](https://groups.google.com/g/t1ops-wear-os-testers) with the Google account used on your watch.
