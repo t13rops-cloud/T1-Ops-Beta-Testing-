@@ -23,7 +23,7 @@ Interested in testing on a real Galaxy Watch, Pixel Watch or another compatible 
 
 ## Choose a face
 
-Priority: **Rugged 02, Rugged 05 and Blackout 02.** Rugged 01, Rugged 03 and Blackout 04 have reached at least 12 opt-ins; please keep testing and stay opted in. Rugged 02, Rugged 05 and Blackout 02 are our highest priorities, each with 4 of 12 opted in at the previous reported check (numbers may have changed). Blackout 03 and Blackout 05 also need testers.
+**January 1 recruitment update:** Rugged 03 and Blackout 04 each have 12 testers continuously opted in for 13 days. Please keep testing and remain opted in; do not uninstall or leave the test. Rugged 01 also has 12 eligible opt-ins but is still early in its 14-day period. Highest recruitment priorities are **all ten Signature faces** (each currently reports zero opt-ins), Rugged 05 and Blackout 02 (4 each), Rugged 02 and Blackout 03 (5 each), Blackout 05 (6), Rugged 04 and Blackout 01 (7 each). Counts are a Jan 1 snapshot, not installation counts. Please choose and actively test any compatible face rather than merely joining the group.
 
 | Face | Join beta | Install on watch |
 |---|---|---|
