@@ -1,6 +1,6 @@
 # T1 Operations Wear OS Beta
 
-We're recruiting volunteers with a **Wear OS 4+ watch and a Google Play account in an eligible country** to install, wear and give honest feedback on tactical Rugged and Blackout watch faces. All ten faces are in closed testing. **December 29 update:** the beta now targets 32 countries: the US, all 27 EU countries (including France), the UK, Canada, Australia and New Zealand. Store availability may take time to refresh.
+We're recruiting volunteers with a **Wear OS 4+ watch and a Google Play account in an eligible country** to install, wear and give honest feedback on tactical Rugged and Blackout watch faces. All ten original faces are in closed testing. **December 29 update:** the beta now targets 32 countries: the US, all 27 EU countries (including France), the UK, Canada, Australia and New Zealand. Store availability may take time to refresh.
 
 [Full beta installation guide](https://t1ops.com/testers?utm_source=github_readme&utm_medium=community&utm_campaign=wearos_beta)
 
@@ -28,6 +28,24 @@ Priority: **Rugged 02, Rugged 05 and Blackout 02.** Rugged 01, Rugged 03 and Bla
 | Blackout 03 | [Join](https://t1ops.com/beta/blackout03/join) | [Install](https://t1ops.com/beta/blackout03/install) |
 | Blackout 04 | [Join](https://t1ops.com/beta/blackout04/join) | [Install](https://t1ops.com/beta/blackout04/install) |
 | Blackout 05 | [Join](https://t1ops.com/beta/blackout05/join) | [Install](https://t1ops.com/beta/blackout05/install) |
+
+## Next-phase beta — nine new watch faces
+
+Google Play Console lists these nine releases in closed testing. Rugged 10 – Denali has been submitted for review and is not yet available. Join the same official tester group first. The direct Google Play URLs below are based on the listed package IDs; availability depends on review propagation, account country, group membership, and actual watch compatibility. If Play shows a price, request an available free code rather than purchasing.
+
+| Face | Join closed beta | Install on watch |
+|---|---|---|
+| Rugged 06 – Area 51 | [Join](https://play.google.com/apps/testing/com.t1ops.rugged06) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.rugged06) |
+| Rugged 07 – Mojave | [Join](https://play.google.com/apps/testing/com.t1ops.rugged07) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.rugged07) |
+| Rugged 08 – Death Valley | [Join](https://play.google.com/apps/testing/com.t1ops.rugged08) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.rugged08) |
+| Rugged 09 – Grand Canyon | [Join](https://play.google.com/apps/testing/com.t1ops.rugged09) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.rugged09) |
+| Blackout 06 – Obsidian | [Join](https://play.google.com/apps/testing/com.t1ops.blackout06) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.blackout06) |
+| Blackout 07 – Nightfall | [Join](https://play.google.com/apps/testing/com.t1ops.blackout07) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.blackout07) |
+| Blackout 08 – Onyx | [Join](https://play.google.com/apps/testing/com.t1ops.blackout08) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.blackout08) |
+| Blackout 09 – Phantom | [Join](https://play.google.com/apps/testing/com.t1ops.blackout09) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.blackout09) |
+| Blackout 10 – Eclipse | [Join](https://play.google.com/apps/testing/com.t1ops.blackout10) | [Install](https://play.google.com/store/apps/details?id=com.t1ops.blackout10) |
+
+For the new batch, if your link does not work, [email beta support](mailto:t13rops@gmail.com?subject=Next-phase%20beta%20installation) with the face, watch model, Wear OS version, Play account country and exact error. The existing beta's 32-country availability described above does not automatically apply to the new batch.
 
 ## Guides rapides / Kurzanleitungen / Guías rápidas / Guias rápidos
 
