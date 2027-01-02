@@ -15,6 +15,8 @@ Interested in testing on a real Galaxy Watch, Pixel Watch or another compatible 
 
 ## How to test
 
+**Important: joining the Google Group or opting in is only the first step.** Please install the face on your physical watch, apply it, use it regularly over the 14-day test and report your genuine experience. You can help more than one face if you can actually test each one. After installation, send us a short confirmation with the face name, watch model and whether you successfully applied it; let us know if you encounter an installation error. No personal details or screenshots are required.
+
 1. Join the [official T1 Operations tester group](https://groups.google.com/g/t1ops-wear-os-testers) with the Google account used on your watch.
 2. Choose a face below and select **Become a tester**. One face is enough to help.
 3. After successfully opting in, if Google Play shows a price, [request a free promo code](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code) with the face name and watch model. Redeem it with the same account. Do not pay to participate; availability is limited.
