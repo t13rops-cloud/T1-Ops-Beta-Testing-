@@ -4,6 +4,12 @@ We're recruiting volunteers with a **Wear OS 4+ watch and a Google Play account 
 
 [Full beta installation guide](https://t1ops.com/testers?utm_source=github_readme&utm_medium=community&utm_campaign=wearos_beta)
 
+## January 2 — free beta code update
+
+**500 new single-use promo codes have been generated for the ten Signature faces (50 per face), scheduled to activate January 2.** The existing original Rugged and Blackout promotions have been extended to March 31, 2027. Please request a code privately before paying; eligibility, activation and remaining inventory must be confirmed. The originals require a compatible Wear OS 4+ watch, and the Signature collection requires Wear OS 5+ with an eligible Play account country.
+
+We're actively seeking real physical-watch owners for the 14-day test. After opting in, [request a free beta code](mailto:t13rops@gmail.com?subject=T1%20Operations%20beta%20code) with your selected face, watch model, Wear OS version and Play country. Install and apply the face, use it regularly, check complications, customization and always-on display, and send honest feedback on installation and use. Do not purchase a face to participate, and do not post a single-use code publicly.
+
 ## NEXTGEN — 48 upcoming watch faces (prelaunch)
 
 The T1 Operations NEXTGEN collection is in preparation for Google Play closed testing: 48 distinct Rugged, Tactical, Aviation, Black Ops, Blackout and Christian designs. All 48 passed the latest automated emulator dial check; physical-watch validation and Play release steps are still pending. **These 48 are not yet available for installation.**
